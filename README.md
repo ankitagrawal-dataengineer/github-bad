@@ -1,1 +1,1 @@
-# github-bad
+# github-bad to earn
